@@ -4,7 +4,8 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 PYTHON_BIN="${PYTHON_BIN:-$(command -v python3 || command -v python)}"
 
-"${SCRIPT_DIR}/start_model_server.sh" &
+export VLLM_SERVER_HOST="${VLLM_SERVER_HOST:-0.0.0.0}"
+"${SCRIPT_DIR}/api/run_model_server.sh" &
 MODEL_PID="$!"
 trap 'kill "${MODEL_PID}" 2>/dev/null || true' EXIT
 
@@ -30,4 +31,5 @@ for _ in range(180):
 raise SystemExit("Timed out waiting for vLLM.")
 PY
 
-exec "${SCRIPT_DIR}/start_chatbot.sh"
+export FRONTEND_SERVER_HOST="${FRONTEND_SERVER_HOST:-0.0.0.0}"
+exec "${SCRIPT_DIR}/api/run_chatbot.sh"

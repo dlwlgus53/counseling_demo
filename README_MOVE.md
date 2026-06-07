@@ -10,8 +10,8 @@
 따로 실행하려면:
 
 ```bash
-./start_model_server.sh
-./start_chatbot.sh
+./api/run_model_server.sh
+./api/run_chatbot.sh
 ```
 
 기본 base model은 `Qwen/Qwen3-VL-8B-Instruct`를 Hugging Face 이름으로 참조합니다.
