@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIRROR Chat</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section id="mode-screen" class="mode-screen">
+        <div class="mode-panel">
+          <h1>상담 모드 선택</h1>
+          <p>시작할 상담 유형을 선택하세요.</p>
+          <div id="mode-options" class="mode-options"></div>
+        </div>
+      </section>
+
+      <header class="topbar">
+        <div>
+          <h1>MIRROR Chat</h1>
+          <p><span id="active-mode-label">상담 모드 미선택</span> · <span id="server-status">모델 서버 확인 중</span></p>
+        </div>
+        <div class="topbar-actions">
+          <button id="mode-button" type="button">모드 변경</button>
+          <button id="reset-button" type="button">새 대화</button>
+        </div>
+      </header>
+
+      <section id="chat-box" class="chat-box" aria-live="polite"></section>
+
+      <section class="camera-panel">
+        <div class="camera-stage">
+          <video id="face-video" autoplay muted playsinline></video>
+          <canvas id="face-overlay"></canvas>
+        </div>
+        <canvas id="face-crop" width="224" height="224" aria-label="얼굴 캡처 미리보기"></canvas>
+        <div class="face-readout">
+          <p id="face-status">카메라 준비 중</p>
+          <p id="face-debug">모델 생성 행동 묘사 대기 중</p>
+        </div>
+      </section>
+
+      <form id="chat-form" class="composer">
+        <textarea id="user-input" rows="2" placeholder="메시지를 입력하세요"></textarea>
+        <button id="send-button" type="submit">전송</button>
+      </form>
+    </main>
+    <script src="/cam_related/face-api.min.js"></script>
+    <script src="/static/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+# Local secrets
+api/config/api_key.json
+
+# Runtime output
+api/src/logs/
+api/src/dials/
+
+# Local environment noise
+.env
+.venv/
+venv/
+*.log
