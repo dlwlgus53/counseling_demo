@@ -1,6 +1,6 @@
 # MOVE Counseling Chatbot API
 
-이 문서는 `/home/jihyunlee/MOVE/start_all.sh`가 이미 실행 중이라는 가정하에, 상담 챗봇 API를 기능별로 어떻게 호출하는지 설명합니다.
+이 문서는 `../api/run_model_server.sh`와 `../api/run_chatbot.sh`가 각각 실행 중이라는 가정하에, 상담 챗봇 API를 기능별로 어떻게 호출하는지 설명합니다.
 
 기본 주소:
 
