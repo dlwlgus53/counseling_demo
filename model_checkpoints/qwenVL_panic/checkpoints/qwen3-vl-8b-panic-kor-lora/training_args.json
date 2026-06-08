@@ -1,7 +1,7 @@
 {
   "model_name_or_path": "Qwen/Qwen3-VL-8B-Instruct",
-  "data_path": "/home/jihyunlee/mirror/MIRROR_code/qwenVL_panic/data/panic_ko_train.jsonl",
-  "output_dir": "/home/jihyunlee/mirror/MIRROR_code/qwenVL_panic/checkpoints/qwen3-vl-8b-panic-kor-lora",
+  "data_path": "/home/jihyunlee/mirror/model_checkpoints/qwenVL_panic/data/panic_ko_train.jsonl",
+  "output_dir": "/home/jihyunlee/mirror/model_checkpoints/qwenVL_panic/checkpoints/qwen3-vl-8b-panic-kor-lora",
   "max_length": 4096,
   "num_train_epochs": 1.0,
   "max_steps": -1,

@@ -1,7 +1,7 @@
 {
   "model_name_or_path": "Qwen/Qwen3-VL-8B-Instruct",
-  "data_path": "/home/jihyunlee/mirror/MIRROR_code/qwenVL_PTSD/data/ptsd_ko_train.jsonl",
-  "output_dir": "/home/jihyunlee/mirror/MIRROR_code/qwenVL_PTSD/checkpoints/qwen3-vl-8b-ptsd-kor-lora",
+  "data_path": "/home/jihyunlee/mirror/model_checkpoints/qwenVL_PTSD/data/ptsd_ko_train.jsonl",
+  "output_dir": "/home/jihyunlee/mirror/model_checkpoints/qwenVL_PTSD/checkpoints/qwen3-vl-8b-ptsd-kor-lora",
   "max_length": 4096,
   "num_train_epochs": 3.0,
   "max_steps": -1,
